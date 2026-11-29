@@ -1,39 +1,9 @@
 {
-  "fetchedAt": "2026-11-28T14:56:38.183Z",
+  "fetchedAt": "2026-11-29T14:55:53.354Z",
   "username": "On0n0k1",
   "totalContributions": 770,
   "totalCommitContributions": 677,
   "weeks": [
-    [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      }
-    ],
     [
       {
         "date": "2025-11-30",
@@ -1591,6 +1561,12 @@
       },
       {
         "date": "2026-11-28",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
         "count": 0
       }
     ]
